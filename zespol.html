@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zespół</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <div class="cta-row">
+        <a href="index.html" class="btn ghost">Powrót na stronę główną</a>
+      </div>
+</head>
+<body>
+
+  <header class="hero" style="text-align:center;">
+    <h1>Nasz Zespół</h1>
+    <p class="lead">Przykładowy tekst</p>
+  </header>
+
+  <main class="wrap">
+
+    <section class="card-grid">
+      <article class="card">
+        <h3>Przykładowa osoba</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+
+      <article class="card">
+        <h3>mgr inż. Jakub Nowiński</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+
+      <article class="card">
+        <h3>prof. Marek Domański</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+
+      <article class="card">
+        <h3>dr Sofia Rosi</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+
+      <article class="card">
+        <h3>inż. Adam Król</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+
+      <article class="card">
+        <h3>dr Li Wen</h3>
+        <p><strong>Specjalizacja:</strong> nazwa stanowiska</p>
+        <p>Opis i np krotki zyciorys</p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="author-footer">
+    <p>Autor: <span>Aleksander Czaja</span></p>
+  </footer>
+
+</body>
+</html>
+<script>
+document.body.classList.add('add-fx');
+document.querySelectorAll('.hero, .panel, .card').forEach(el => {
+  el.addEventListener('mousemove', e => {
+    const rect = el.getBoundingClientRect();
+    el.style.setProperty('--x', `${e.clientX - rect.left}px`);
+    el.style.setProperty('--y', `${e.clientY - rect.top}px`);
+  });
+});
+</script>
+
